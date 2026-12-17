@@ -18,7 +18,7 @@ Do **not** spill tiny structured results (short JSON, single error messages). Do
 
 ## Tools / CLI
 
-Package: [`tools/agent-output`](../../../tools/agent-output).
+Package: [`tools/agent-output`].
 
 ```bash
 cd tools/agent-output && npm install   # once
