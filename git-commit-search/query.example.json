@@ -1,0 +1,10 @@
+{
+  "mode": "snapshot",
+  "keywords": ["exampleKeyword"],
+  "commits": ["HEAD", "abc1234^..def5678"],
+  "paths": ["src/"],
+  "context": 2,
+  "ignore_case": false,
+  "max_hits": 200,
+  "output": ".cursor/skills/git-commit-search/results.json"
+}
